@@ -5,13 +5,13 @@ A collection of accepted LeetCode solutions automatically synced by LeetBridge.
 <!-- SOLUTIONS_START -->
 
 <p align="center">
-<a href="#solution-archive"><img src=".leetbridge/progress.svg" alt="38 solved: 11 Easy, 24 Medium, 3 Hard" width="33.333%"></a><a href="https://github.com/Aditya237-web/Leetcode_mine/search?q=language%3AJava&amp;type=code"><img src=".leetbridge/languages.svg" alt="Solution languages" width="33.333%"></a><a href="https://leetcode.com/u/Adityacodes579/"><img src=".leetbridge/difficulty.svg" alt="Difficulty breakdown" width="33.333%"></a>
+<a href="#solution-archive"><img src=".leetbridge/progress.svg" alt="39 solved: 11 Easy, 25 Medium, 3 Hard" width="33.333%"></a><a href="https://github.com/Aditya237-web/Leetcode_mine/search?q=language%3AJava&amp;type=code"><img src=".leetbridge/languages.svg" alt="Solution languages" width="33.333%"></a><a href="https://leetcode.com/u/Adityacodes579/"><img src=".leetbridge/difficulty.svg" alt="Difficulty breakdown" width="33.333%"></a>
 </p>
 
 <!-- LEETBRIDGE_ARCHIVE_CELLS_V3 -->
 <a name="solution-archive"></a>
 <p align="center"><picture>
-<img src=".leetbridge/archive/header.svg?v=3" alt="Solution Archive: 38 accepted problems synced by LeetBridge" width="100%">
+<img src=".leetbridge/archive/header.svg?v=3" alt="Solution Archive: 39 accepted problems synced by LeetBridge" width="100%">
 </picture></p>
 <table align="center" width="100%">
 <tbody>
@@ -52,6 +52,7 @@ A collection of accepted LeetCode solutions automatically synced by LeetBridge.
 <tr><td width="53%"><a href="https://leetcode.com/problems/minimum-xor-path-in-a-grid/"><img src=".leetbridge/archive/problems/3882-minimum-xor-path-in-a-grid.svg?v=3" alt="3882 · Minimum XOR Path in a Grid" width="100%"></a></td><td width="17%"><picture><img src=".leetbridge/archive/difficulties/medium.svg?v=3" alt="Medium" width="100%"></picture></td><td width="30%"><a href="3882-minimum-xor-path-in-a-grid/solution.java"><img src=".leetbridge/archive/languages/java-6eff4c85.svg?v=3" alt="Java" width="100%"></a></td></tr>
 <tr><td width="53%"><a href="https://leetcode.com/problems/count-digit-appearances/"><img src=".leetbridge/archive/problems/3895-count-digit-appearances.svg?v=3" alt="3895 · Count Digit Appearances" width="100%"></a></td><td width="17%"><picture><img src=".leetbridge/archive/difficulties/medium.svg?v=3" alt="Medium" width="100%"></picture></td><td width="30%"><a href="3895-count-digit-appearances/solution.java"><img src=".leetbridge/archive/languages/java-6eff4c85.svg?v=3" alt="Java" width="100%"></a></td></tr>
 <tr><td width="53%"><a href="https://leetcode.com/problems/maximum-number-of-items-from-sale-i/"><img src=".leetbridge/archive/problems/3946-maximum-number-of-items-from-sale-i.svg?v=3" alt="3946 · Maximum Number of Items From Sale I" width="100%"></a></td><td width="17%"><picture><img src=".leetbridge/archive/difficulties/medium.svg?v=3" alt="Medium" width="100%"></picture></td><td width="30%"><a href="3946-maximum-number-of-items-from-sale-i/solution.java"><img src=".leetbridge/archive/languages/java-6eff4c85.svg?v=3" alt="Java" width="100%"></a></td></tr>
+<tr><td width="53%"><a href="https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/"><img src=".leetbridge/archive/problems/3947-maximum-number-of-items-from-sale-ii.svg?v=3" alt="3947 · Maximum Number of Items From Sale II" width="100%"></a></td><td width="17%"><picture><img src=".leetbridge/archive/difficulties/medium.svg?v=3" alt="Medium" width="100%"></picture></td><td width="30%"><a href="3947-maximum-number-of-items-from-sale-ii/solution.java"><img src=".leetbridge/archive/languages/java-6eff4c85.svg?v=3" alt="Java" width="100%"></a></td></tr>
 <tr><td width="53%"><a href="https://leetcode.com/problems/rearrange-array-by-removing-distinct-values/"><img src=".leetbridge/archive/problems/4065-rearrange-array-by-removing-distinct-values.svg?v=3" alt="4065 · Rearrange Array by Removing Distinct Values" width="100%"></a></td><td width="17%"><picture><img src=".leetbridge/archive/difficulties/easy.svg?v=3" alt="Easy" width="100%"></picture></td><td width="30%"><a href="4065-rearrange-array-by-removing-distinct-values/solution.java"><img src=".leetbridge/archive/languages/java-6eff4c85.svg?v=3" alt="Java" width="100%"></a></td></tr>
 </tbody>
 </table>
